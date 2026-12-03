@@ -10,6 +10,7 @@ sudo apt install -y \
     libx11-dev \
     markdown \
     procps \
+    python3-pylsp \
     rlwrap \
     tmux \
     unzip
