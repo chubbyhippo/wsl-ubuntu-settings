@@ -4,6 +4,7 @@ sudo apt install -y \
     build-essential \
     cmake \
     curl \
+    dict \
     file \
     git \
     guile-3.0 \
