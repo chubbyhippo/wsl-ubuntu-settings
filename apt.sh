@@ -2,6 +2,7 @@
 
 sudo apt install -y \
     build-essential \
+    clangd \
     cmake \
     curl \
     dict \
