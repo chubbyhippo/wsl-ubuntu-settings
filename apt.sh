@@ -5,6 +5,7 @@ sudo apt install -y \
     cmake \
     curl \
     dict \
+    dictd \
     file \
     git \
     guile-3.0 \
