@@ -7,6 +7,7 @@ sudo apt install -y \
     dict \
     dictd \
     dict-gcide \
+    dict-wn \
     file \
     git \
     guile-3.0 \
