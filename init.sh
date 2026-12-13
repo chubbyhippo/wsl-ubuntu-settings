@@ -15,8 +15,6 @@ mkdir -p ~/.config/mise
 [ -f ~/.config/mise/config.toml ] || curl -fsSL https://raw.githubusercontent.com/chubbyhippo/wsl-ubuntu-settings/refs/heads/main/mise.toml -o ~/.config/mise/config.toml
 sudo apt install -y autoconf m4 libncurses-dev libssl-dev
 ~/.local/bin/mise install --yes
-# starship
-command -v starship >/dev/null 2>&1 || curl -fsSL https://starship.rs/install.sh | sh
 # bashrc — append once, keyed on the gac alias ('>>' creates the file if missing)
 grep -qsF 'alias gac=' ~/.bashrc || curl -fsSL https://raw.githubusercontent.com/chubbyhippo/wsl-ubuntu-settings/refs/heads/main/.bashrc >> ~/.bashrc
 # brew
