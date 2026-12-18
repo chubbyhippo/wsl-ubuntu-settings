@@ -16,6 +16,7 @@ sudo apt install -y \
     markdown \
     procps \
     python3-pylsp \
+    r-base \
     rlwrap \
     tmux \
     unzip
